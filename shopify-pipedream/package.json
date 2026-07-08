@@ -1,0 +1,9 @@
+{
+  "name": "shopify-pipedream-onboarding",
+  "version": "1.0.0",
+  "description": "Shopify orders/create -> Pipedream onboarding email automation",
+  "type": "module",
+  "scripts": {
+    "test:local": "node local-test/run-filter.mjs"
+  }
+}
