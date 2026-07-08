@@ -113,7 +113,7 @@ curl -X POST https://<your-endpoint>.m.pipedream.net \
 
 ## Submission details
 
-- **Source Code / GitHub Repository:** _<add your repo link after pushing this folder>_
-- **Deployment Link:** _<your Pipedream workflow / HTTP endpoint URL>_
-- **Full Name:** _<your name>_
-- **Phone Number:** _<your number>_
+- **Source Code / GitHub Repository:** https://github.com/Ashish9720/shopify-pipedream-onboarding
+- **Deployment Link:** https://eox63zqvxny4uik.m.pipedream.net
+- **Full Name:** Ashish Gupta
+- **Phone Number:** 9720777067
